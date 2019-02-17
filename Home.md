@@ -1,3 +1,4 @@
+```
 {
   "Name": "DemoXType",
   "CreationDate": "2019-2-17",
@@ -74,13 +75,13 @@
     }
   ]
 }
-
+```
 
 
 ----
 
 
-
+```go
 package main
 import (
 	"fmt"
@@ -112,3 +113,4 @@ func main() {
 		}
 	}
 }
+```
